@@ -1,0 +1,22 @@
+# Token 配置示例
+# 复制此文件为 tokens.yaml 并填入真实 token
+
+github:
+  # GitHub Personal Access Token
+  # 需要 repo 权限
+  token: "ghp_xxxxxxxxxxxx"
+
+vercel:
+  # Vercel API Token
+  # 用于部署
+  token: "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+
+lark:
+  # 飞书 Webhook（可选）
+  # 用于通知
+  webhook: "https://open.feishu.cn/open-apis/bot/v2/hook/xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+
+openai:
+  # OpenAI API Key（可选）
+  # 用于特定 AI 功能
+  api_key: "sk-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"

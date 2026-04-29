@@ -1,0 +1,49 @@
+# 角色权限配置
+
+roles:
+  coordinator:
+    can_invoke:
+      - po
+      - ba
+      - tech-lead
+      - qa
+      - devops
+      - dev
+    can_access:
+      - all
+
+  po:
+    can_invoke:
+      - ba
+    can_access:
+      - requirements
+
+  ba:
+    can_invoke: []
+    can_access:
+      - requirements
+      - user-stories
+
+  tech-lead:
+    can_invoke:
+      - dev
+    can_access:
+      - architecture
+      - code
+
+  qa:
+    can_invoke: []
+    can_access:
+      - tests
+      - specs
+
+  devops:
+    can_invoke: []
+    can_access:
+      - ci-cd
+      - environments
+
+  dev:
+    can_invoke: []
+    can_access:
+      - code
