@@ -1,0 +1,6 @@
+[submodule "skills"]
+	path = skills
+	url = https://github.com/seabornlee/ai-factory-skills.git
+[submodule "templates"]
+	path = templates
+	url = https://github.com/seabornlee/ai-factory-templates.git
